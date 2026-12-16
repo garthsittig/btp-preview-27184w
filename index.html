@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>BT Pearson Tires &amp; Service · Content &amp; Email Mockups (Draft)</title>
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:'Archivo Black';src:url('fonts/ArchivoBlack-Regular.ttf') format('truetype');font-display:swap}
+@font-face{font-family:'Hind';src:url('fonts/Hind-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Hind';src:url('fonts/Hind-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+:root{--navy:#0f172a;--yellow:#f2cc2d;--cream:#faf6ef;--sand:#eee2cf;--ink:#1f2430;--muted:#5b4f40}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Hind',Arial,sans-serif;background:var(--cream);color:var(--ink);font-size:17px;line-height:1.5}
+h1,h2,h3{font-family:'Archivo Black',Arial,sans-serif;font-weight:400;line-height:1.1;margin:0}
+.draftbar{background:var(--yellow);color:var(--navy);text-align:center;font-family:'Archivo Black',Arial,sans-serif;letter-spacing:.12em;font-size:14px;padding:8px 12px}
+header.hero{background:var(--navy);color:#fff;padding:36px 20px 30px;text-align:center}
+header.hero img{width:92px;height:auto;background:#fff;border-radius:12px;padding:6px}
+header.hero .kicker{color:var(--yellow);margin:18px 0 8px}
+header.hero h1{font-size:clamp(28px,6vw,52px);max-width:900px;margin:0 auto}
+header.hero p.sub{max-width:640px;margin:14px auto 0;color:#d9dfea;font-size:18px}
+.kicker{font-family:'Archivo Black',Arial,sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;margin:0 0 6px}
+nav.jump{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--yellow);display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:8px}
+nav.jump a{font-family:'Archivo Black',Arial,sans-serif;font-size:13px;text-decoration:none;color:var(--navy);padding:7px 12px;border-radius:999px;background:var(--sand)}
+nav.jump a:hover{background:var(--yellow)}
+main{max-width:1180px;margin:0 auto;padding:10px 16px 60px}
+section{padding:34px 0 10px}
+section>h2{font-size:clamp(24px,4.5vw,36px);color:var(--navy)}
+section>.intro{color:var(--muted);max-width:760px;margin:8px 0 22px}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.reel{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(15,23,42,.10);display:flex;flex-direction:column}
+.reel video{width:100%;aspect-ratio:9/16;background:#000;display:block;max-height:78vh;object-fit:contain}
+.reel-text{padding:16px 16px 18px}
+.reel h3,.carousel h3,.email h3{font-size:22px;color:var(--navy);margin-bottom:8px}
+.does{background:var(--navy);color:#fff;border-left:6px solid var(--yellow);border-radius:8px;padding:10px 12px;margin:12px 0 0;font-size:15px}
+.does span{display:block;font-family:'Archivo Black',Arial,sans-serif;color:var(--yellow);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.carousel{background:#fff;border-radius:16px;padding:18px 16px 14px;box-shadow:0 4px 18px rgba(15,23,42,.10)}
+.caption{color:var(--muted);margin:0 0 12px}
+.stage{position:relative;background:#f3efe7;border-radius:12px;overflow:hidden}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:center;display:block;user-select:none}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:none;background:rgba(15,23,42,.78);color:var(--yellow);font-size:22px;cursor:pointer;z-index:2}
+.arrow.prev{left:8px}.arrow.next{right:8px}
+.arrow:disabled{opacity:.25;cursor:default}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:15px;color:var(--muted)}
+.dots{display:flex;gap:7px}
+.dot{width:11px;height:11px;border-radius:50%;border:none;background:#cbd5e1;padding:0;cursor:pointer}
+.dot.on{background:var(--navy)}
+.overview{display:flex;flex-direction:column;gap:18px;align-items:center}
+.overview figure{margin:0;width:100%;max-width:1100px}
+.overview img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 3px 14px rgba(15,23,42,.14);background:#fff}
+.overview figcaption{text-align:right;font-size:13px;color:var(--muted);margin-top:4px}
+.emails{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.email{background:#fff;border-radius:16px;padding:18px 16px;box-shadow:0 4px 18px rgba(15,23,42,.10)}
+.email-pages{margin-top:14px;display:flex;flex-direction:column;gap:10px}
+.email-pages img{width:100%;height:auto;display:block;border:1px solid #e5e0d6;border-radius:6px}
+footer{background:var(--navy);color:#d9dfea;text-align:center;padding:26px 16px;font-size:15px}
+footer strong{color:var(--yellow)}
+@media (max-width:600px){body{font-size:16px}.arrow{width:38px;height:38px}}
+</style>
+</head>
+<body>
+<div class="draftbar">DRAFT FOR REVIEW</div>
+<header class="hero">
+  <img src="img/logo.png" alt="BT Pearson Tires &amp; Service logo">
+  <p class="kicker">Content &amp; Email Mockups · Draft</p>
+  <h1>Reels, Comic Carousels &amp; Emails for BT Pearson Tires &amp; Service</h1>
+  <p class="sub">Prepared for Craig, Colby and the BT Pearson Tires &amp; Service team by Garth Sittig · December 2026. Everything plays and reads right here on this page.</p>
+</header>
+<nav class="jump">
+  <a href="#reels">Reels</a><a href="#carousels">Comic Carousels</a><a href="#overview">Overview</a><a href="#emails">Email Samples</a>
+</nav>
+<main>
+  <section id="reels">
+    <h2>Reels</h2>
+    <p class="intro">Five 15-second vertical reels: the three in the overview, plus two bonus reels. Tap play on any reel. Turn your sound on to hear the music and effects.</p>
+    <div class="reels">
+      <article class="reel">
+        <video controls playsinline preload="metadata" poster="videos/reel-1-guys-its-a-tire-poster.jpg">
+          <source src="videos/reel-1-guys-its-a-tire.mp4" type="video/mp4">
+        </video>
+        <div class="reel-text">
+          <p class="kicker">Reel 1 · 15 sec</p>
+          <h3>"Guys, It's a Tire"</h3>
+          <p>The crew gathers around a tire with slow-building, confused murmurs. Craig deadpans, "Guys, it's a tire," the crew gives him a slow clap, and Craig smirks: "Had to make sure you were paying attention."</p>
+          <p class="does"><span>What it does</span>Gets a laugh first, then shows a crew that's sharp, playful and clearly expert with tires.</p>
+        </div>
+      </article>
+      <article class="reel">
+        <video controls playsinline preload="metadata" poster="videos/reel-2-meet-the-crew-poster.jpg">
+          <source src="videos/reel-2-meet-the-crew.mp4" type="video/mp4">
+        </video>
+        <div class="reel-text">
+          <p class="kicker">Reel 2 · 15 sec</p>
+          <h3>"Meet the Crew"</h3>
+          <p>A crew intro, ending on "New owners. Same great crew."</p>
+          <p class="does"><span>What it does</span>Puts friendly faces to the shop and shows customers the same crew they know is still taking care of them.</p>
+        </div>
+      </article>
+      <article class="reel">
+        <video controls playsinline preload="metadata" poster="videos/reel-3-what-they-do-poster.jpg">
+          <source src="videos/reel-3-what-they-do.mp4" type="video/mp4">
+        </video>
+        <div class="reel-text">
+          <p class="kicker">Reel 3 · 15 sec</p>
+          <h3>"What They Do"</h3>
+          <p>Whip-cuts through tires, repair, alignments and lift kits, ending on "The crew has you covered."</p>
+          <p class="does"><span>What it does</span>Shows the full range of services in 15 seconds, so one reel covers everything the shop can fix.</p>
+        </div>
+      </article>
+      <article class="reel">
+        <video controls playsinline preload="metadata" poster="videos/reel-4-32-psi-poster.jpg">
+          <source src="videos/reel-4-32-psi.mp4" type="video/mp4">
+        </video>
+        <div class="reel-text">
+          <p class="kicker">Bonus Reel 4 · 15 sec</p>
+          <h3>"32 PSI"</h3>
+          <p>A routine tire pressure check, played like a movie trailer, ending on the crew: "Done. 32 PSI."</p>
+          <p class="does"><span>What it does</span>Turns an everyday check into a fun, cinematic moment that shows how much care the crew puts into the small stuff.</p>
+        </div>
+      </article>
+      <article class="reel">
+        <video controls playsinline preload="metadata" poster="videos/reel-5-thats-it-poster.jpg">
+          <source src="videos/reel-5-thats-it.mp4" type="video/mp4">
+        </video>
+        <div class="reel-text">
+          <p class="kicker">Bonus Reel 5 · 15 sec</p>
+          <h3>"That's It?"</h3>
+          <p>It makes a noise, and a smell, and a different noise. The crew gets to work, the car comes out perfect, and the customer asks, "That's it?"</p>
+          <p class="does"><span>What it does</span>Gets a laugh from a familiar customer moment and shows quick, friendly service.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="carousels">
+    <h2>Comic Carousels</h2>
+    <p class="intro">12 comic-book style posts using the crew caricatures. Swipe, or use the arrows, to move through each carousel's slides in order.</p>
+    <div class="cars">
+      <article class="carousel" data-n="1">
+        <p class="kicker">Carousel 1 of 12</p>
+        <h3>The Pit Stop</h3>
+        <p class="caption">The crew goes pit-crew on a flat, and the coffee's still hot.</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-1-slide-1.jpg" alt="Carousel 1 - Slide 1" loading="eager" draggable="false"><img src="carousels/carousel-1-slide-2.jpg" alt="Carousel 1 - Slide 2" loading="eager" draggable="false"><img src="carousels/carousel-1-slide-3.jpg" alt="Carousel 1 - Slide 3" loading="eager" draggable="false"><img src="carousels/carousel-1-slide-4.jpg" alt="Carousel 1 - Slide 4" loading="eager" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="2">
+        <p class="kicker">Carousel 2 of 12</p>
+        <h3>The Alignment</h3>
+        <p class="caption">A slow-mo alignment, and it drives off dead straight.</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-2-slide-1.jpg" alt="Carousel 2 - Slide 1" loading="eager" draggable="false"><img src="carousels/carousel-2-slide-2.jpg" alt="Carousel 2 - Slide 2" loading="eager" draggable="false"><img src="carousels/carousel-2-slide-3.jpg" alt="Carousel 2 - Slide 3" loading="eager" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 3</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div></div>
+      </article>
+      <article class="carousel" data-n="3">
+        <p class="kicker">Carousel 3 of 12</p>
+        <h3>How Tall?</h3>
+        <p class="caption">A lift truck so tall it needs a ladder.</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-3-slide-1.jpg" alt="Carousel 3 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-3-slide-2.jpg" alt="Carousel 3 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-3-slide-3.jpg" alt="Carousel 3 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-3-slide-4.jpg" alt="Carousel 3 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="4">
+        <p class="kicker">Carousel 4 of 12</p>
+        <h3>Heard You Coming</h3>
+        <p class="caption">The counter guy diagnoses by ear.</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-4-slide-1.jpg" alt="Carousel 4 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-4-slide-2.jpg" alt="Carousel 4 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-4-slide-3.jpg" alt="Carousel 4 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-4-slide-4.jpg" alt="Carousel 4 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="5">
+        <p class="kicker">Carousel 5 of 12</p>
+        <h3>The Stack-Off</h3>
+        <p class="caption">A tire-stacking duel.</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-5-slide-1.jpg" alt="Carousel 5 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-5-slide-2.jpg" alt="Carousel 5 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-5-slide-3.jpg" alt="Carousel 5 - Slide 3" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 3</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div></div>
+      </article>
+      <article class="carousel" data-n="6">
+        <p class="kicker">Carousel 6 of 12</p>
+        <h3>The Slow Leak</h3>
+        <p class="caption">"Patient is stable."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-6-slide-1.jpg" alt="Carousel 6 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-6-slide-2.jpg" alt="Carousel 6 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-6-slide-3.jpg" alt="Carousel 6 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-6-slide-4.jpg" alt="Carousel 6 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="7">
+        <p class="kicker">Carousel 7 of 12</p>
+        <h3>The Light</h3>
+        <p class="caption">"Not haunted. Just fixed."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-7-slide-1.jpg" alt="Carousel 7 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-7-slide-2.jpg" alt="Carousel 7 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-7-slide-3.jpg" alt="Carousel 7 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-7-slide-4.jpg" alt="Carousel 7 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="8">
+        <p class="kicker">Carousel 8 of 12</p>
+        <h3>The Maestro</h3>
+        <p class="caption">"Torqued to spec. Every lug. Every time."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-8-slide-1.jpg" alt="Carousel 8 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-8-slide-2.jpg" alt="Carousel 8 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-8-slide-3.jpg" alt="Carousel 8 - Slide 3" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 3</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div></div>
+      </article>
+      <article class="carousel" data-n="9">
+        <p class="kicker">Carousel 9 of 12</p>
+        <h3>The Glow Up</h3>
+        <p class="caption">"Same truck. New attitude."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-9-slide-1.jpg" alt="Carousel 9 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-9-slide-2.jpg" alt="Carousel 9 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-9-slide-3.jpg" alt="Carousel 9 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-9-slide-4.jpg" alt="Carousel 9 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="10">
+        <p class="kicker">Carousel 10 of 12</p>
+        <h3>The Waiting Room</h3>
+        <p class="caption">"Maybe next time."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-10-slide-1.jpg" alt="Carousel 10 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-10-slide-2.jpg" alt="Carousel 10 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-10-slide-3.jpg" alt="Carousel 10 - Slide 3" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 3</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div></div>
+      </article>
+      <article class="carousel" data-n="11">
+        <p class="kicker">Carousel 11 of 12</p>
+        <h3>The Test Start</h3>
+        <p class="caption">"Music to our ears."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-11-slide-1.jpg" alt="Carousel 11 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-11-slide-2.jpg" alt="Carousel 11 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-11-slide-3.jpg" alt="Carousel 11 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-11-slide-4.jpg" alt="Carousel 11 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+      <article class="carousel" data-n="12">
+        <p class="kicker">Carousel 12 of 12</p>
+        <h3>The Trail Test</h3>
+        <p class="caption">"Built for the red rocks."</p>
+        <div class="stage">
+          <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+          <div class="track"><img src="carousels/carousel-12-slide-1.jpg" alt="Carousel 12 - Slide 1" loading="lazy" draggable="false"><img src="carousels/carousel-12-slide-2.jpg" alt="Carousel 12 - Slide 2" loading="lazy" draggable="false"><img src="carousels/carousel-12-slide-3.jpg" alt="Carousel 12 - Slide 3" loading="lazy" draggable="false"><img src="carousels/carousel-12-slide-4.jpg" alt="Carousel 12 - Slide 4" loading="lazy" draggable="false"></div>
+          <button class="arrow next" aria-label="Next slide">&#10095;</button>
+        </div>
+        <div class="meta"><span class="count">Slide 1 of 4</span><div class="dots"><button class="dot on" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button><button class="dot" aria-label="Slide 4"></button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="overview">
+    <h2>Overview</h2>
+    <p class="intro">The short overview that ties all of it together, 21 pages. Scroll down to read it.</p>
+    <div class="overview">
+        <figure><img src="overview/overview-page-01.jpg" alt="Overview page 1" loading="eager"><figcaption>Page 1 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-02.jpg" alt="Overview page 2" loading="eager"><figcaption>Page 2 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-03.jpg" alt="Overview page 3" loading="lazy"><figcaption>Page 3 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-04.jpg" alt="Overview page 4" loading="lazy"><figcaption>Page 4 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-05.jpg" alt="Overview page 5" loading="lazy"><figcaption>Page 5 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-06.jpg" alt="Overview page 6" loading="lazy"><figcaption>Page 6 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-07.jpg" alt="Overview page 7" loading="lazy"><figcaption>Page 7 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-08.jpg" alt="Overview page 8" loading="lazy"><figcaption>Page 8 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-09.jpg" alt="Overview page 9" loading="lazy"><figcaption>Page 9 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-10.jpg" alt="Overview page 10" loading="lazy"><figcaption>Page 10 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-11.jpg" alt="Overview page 11" loading="lazy"><figcaption>Page 11 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-12.jpg" alt="Overview page 12" loading="lazy"><figcaption>Page 12 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-13.jpg" alt="Overview page 13" loading="lazy"><figcaption>Page 13 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-14.jpg" alt="Overview page 14" loading="lazy"><figcaption>Page 14 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-15.jpg" alt="Overview page 15" loading="lazy"><figcaption>Page 15 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-16.jpg" alt="Overview page 16" loading="lazy"><figcaption>Page 16 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-17.jpg" alt="Overview page 17" loading="lazy"><figcaption>Page 17 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-18.jpg" alt="Overview page 18" loading="lazy"><figcaption>Page 18 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-19.jpg" alt="Overview page 19" loading="lazy"><figcaption>Page 19 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-20.jpg" alt="Overview page 20" loading="lazy"><figcaption>Page 20 of 21</figcaption></figure>
+        <figure><img src="overview/overview-page-21.jpg" alt="Overview page 21" loading="lazy"><figcaption>Page 21 of 21</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="emails">
+    <h2>Email Samples</h2>
+    <p class="intro">Three sample emails: reactivation, a winter alignment promo, and an after-the-visit follow-up.</p>
+    <div class="emails">
+      <article class="email">
+        <p class="kicker">Email Sample 1 · Reactivation</p>
+        <h3>"It's been a while. Your tires miss us."</h3>
+        <p>A warm hello to past customers with a seasonal tire check-up angle and one clear call to action: call the shop.</p>
+        <p class="does"><span>What it does</span>Brings past customers back through the door with a friendly nudge, not a hard sell.</p>
+        <div class="email-pages">
+          <img src="emails/email-1-reactivation-page-1.jpg" alt="Email Sample 1 · Reactivation, page 1" loading="lazy">
+          <img src="emails/email-1-reactivation-page-2.jpg" alt="Email Sample 1 · Reactivation, page 2" loading="lazy">
+        </div>
+      </article>
+      <article class="email">
+        <p class="kicker">Email Sample 2 · Winter alignment promo</p>
+        <h3>Winter alignment special</h3>
+        <p>A seasonal promo layout. The price is a placeholder marked "[$XX] example"; BT Pearson Tires & Service chooses the real offer and end date.</p>
+        <p class="does"><span>What it does</span>Gives a seasonal reason to book, with the offer fully in the shop's hands.</p>
+        <div class="email-pages">
+          <img src="emails/email-2-winter-alignment-promo-page-1.jpg" alt="Email Sample 2 · Winter alignment promo, page 1" loading="lazy">
+          <img src="emails/email-2-winter-alignment-promo-page-2.jpg" alt="Email Sample 2 · Winter alignment promo, page 2" loading="lazy">
+        </div>
+      </article>
+      <article class="email">
+        <p class="kicker">Email Sample 3 · After-the-visit follow-up</p>
+        <h3>After the visit: three friendly nudges</h3>
+        <p>Service done, then a thank-you plus review ask on day 1, a check-in on day 30, and a rotation reminder at 5,000 miles or 6 months.</p>
+        <p class="does"><span>What it does</span>Keeps the shop in touch after every visit and asks happy customers for reviews, automatically.</p>
+        <div class="email-pages">
+          <img src="emails/email-3-after-the-visit-page-1.jpg" alt="Email Sample 3 · After-the-visit follow-up, page 1" loading="lazy">
+          <img src="emails/email-3-after-the-visit-page-2.jpg" alt="Email Sample 3 · After-the-visit follow-up, page 2" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><strong>DRAFT</strong> · First drafts for your input. BT Pearson Tires &amp; Service · Santa Clara, UT</footer>
+<script>
+document.querySelectorAll('.carousel').forEach(function(c){
+  var t=c.querySelector('.track'), prev=c.querySelector('.prev'), next=c.querySelector('.next');
+  var dots=[].slice.call(c.querySelectorAll('.dot')), count=c.querySelector('.count'), n=dots.length;
+  function idx(){return Math.round(t.scrollLeft/t.clientWidth);}
+  function go(i){i=Math.max(0,Math.min(n-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'});}
+  function upd(){var i=idx();dots.forEach(function(d,k){d.classList.toggle('on',k===i);});count.textContent='Slide '+(i+1)+' of '+n;prev.disabled=i===0;next.disabled=i===n-1;}
+  prev.addEventListener('click',function(){go(idx()-1);});
+  next.addEventListener('click',function(){go(idx()+1);});
+  dots.forEach(function(d,k){d.addEventListener('click',function(){go(k);});});
+  t.addEventListener('scroll',function(){window.requestAnimationFrame(upd);});
+  window.addEventListener('resize',upd);
+  upd();
+});
+document.querySelectorAll('video').forEach(function(v){
+  v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v)o.pause();});});
+});
+</script>
+</body>
+</html>
